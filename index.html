@@ -176,6 +176,11 @@ header.nav{
 }
 .project-buttons a:hover{background:var(--surface-hover);border-color:var(--signal);}
 
+/* ---------- Video ---------- */
+.video-wrap{grid-column:1/-1;margin-top:8px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);}
+.video-wrap video{width:100%;display:block;background:#000;}
+.video-caption{font-family:var(--font-mono);font-size:11.5px;color:var(--text-muted);text-align:center;padding:10px 0;margin:0;background:var(--surface);}
+
 /* ---------- Carousel ---------- */
 .carousel-wrap{grid-column:1/-1;margin-top:8px;}
 .carousel-container{position:relative;display:flex;align-items:center;gap:10px;}
@@ -229,7 +234,7 @@ footer{
     </p>
     <div class="hero-tags">
       <span class="tag">4+ years experience</span>
-      <span class="tag">PySpark · AWS Glue · Redshift</span>
+      <span class="tag">Python · SQL · PySpark · AWS Glue · Redshift</span>
       <span class="tag relocate"><i class="fa-solid fa-arrow-right-long" style="font-size:10px;"></i> Relocating to Germany</span>
     </div>
     <div class="hero-buttons">
@@ -304,6 +309,34 @@ footer{
     <div class="node"></div>
     <div class="stage-head"><h2>Projects</h2></div>
     <div class="grid">
+
+      <div class="project-card">
+        <h3>AML Copilot — AI-Powered Anti-Money-Laundering Detection System</h3>
+        <p class="desc">
+          Combines rule-based transaction monitoring with LLM-generated compliance narratives. Detects structuring, high-risk jurisdiction transfers, and velocity spikes, then generates analyst-ready SAR-style reports via the Claude API.
+        </p>
+        <ul class="feature-list">
+          <li>Structuring detection</li>
+          <li>High-risk jurisdiction transfer flags</li>
+          <li>Velocity spike detection</li>
+          <li>Claude-generated SAR-style narratives</li>
+          <li>FastAPI backend</li>
+          <li>Streamlit dashboard</li>
+          <li>Documented LLM hallucination fix</li>
+        </ul>
+        <div class="stack-row"><b>Stack:</b> Python · FastAPI · Streamlit · Claude API · Rule-based detection</div>
+        <div class="project-buttons">
+          <a href="https://github.com/ParvathyShajikumar/aml-copilot" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <div class="video-wrap">
+        <video controls preload="metadata">
+          <source src="https://raw.githubusercontent.com/ParvathyShajikumar/aml-copilot/main/demo.webm" type="video/webm">
+          Your browser does not support embedded video. <a href="https://github.com/ParvathyShajikumar/aml-copilot/blob/main/demo.webm">Watch the demo on GitHub</a>.
+        </video>
+        <p class="video-caption">AML Copilot — live demo</p>
+      </div>
 
       <div class="project-card">
         <h3>schema-drift-guard — Data Contract Enforcement System</h3>
